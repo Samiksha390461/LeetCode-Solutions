@@ -8,6 +8,7 @@ class Solution {
             int y = pq.remove();
             if(x!=y) pq.add(x-y);
         }
+        
         if(pq.size()==1) return pq.peek();
         else return 0;
         
